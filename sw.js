@@ -1,4 +1,4 @@
-// Central DLL: abre na hora com a cópia guardada no aparelho (09/12/2026, pedido do usuário: "velocidade").
+// Torre Ops (antes Central DLL): abre na hora com a cópia guardada no aparelho (09/12/2026, pedido do usuário: "velocidade").
 // Antes buscava sempre o site inteiro (~314 KB) a cada abertura. Agora mostra a cópia guardada na hora e,
 // por trás, baixa a versão do GitHub; se mudou, guarda a nova e o site mostra "Versão nova: Atualizar".
 // Sem internet, a cópia guardada continua abrindo. Dados do Supabase e fontes do Google NUNCA passam por aqui:

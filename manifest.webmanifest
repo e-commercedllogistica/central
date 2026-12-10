@@ -1,7 +1,7 @@
 {
-  "name": "Central DLL",
-  "short_name": "Central DLL",
-  "description": "A operação da DLL Logística em uma tela só: faltantes, perdidos, agregação e mais.",
+  "name": "Torre Ops",
+  "short_name": "Torre Ops",
+  "description": "Torre Ops, criada por Ruan Felisbino: a operação de última milha em uma tela só (faltantes, perdidos, agregação e mais).",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
